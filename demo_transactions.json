@@ -1,0 +1,44 @@
+[
+  {
+    "amount": 2500,
+    "transaction_hour": 14,
+    "merchant_category": "Food",
+    "card_type": "Visa",
+    "transaction_channel": "POS",
+    "location": "Mumbai",
+    "distance_from_home_km": 5,
+    "prev_transactions_24hr": 2,
+    "card_age_months": 36,
+    "customer_age": 32,
+    "credit_score": 720,
+    "account_status": "Active"
+  },
+  {
+    "amount": 22000,
+    "transaction_hour": 1,
+    "merchant_category": "Travel",
+    "card_type": "MasterCard",
+    "transaction_channel": "Online",
+    "location": "Foreign",
+    "distance_from_home_km": 500,
+    "prev_transactions_24hr": 15,
+    "card_age_months": 2,
+    "customer_age": 26,
+    "credit_score": 390,
+    "account_status": "Inactive"
+  },
+  {
+    "amount": 9800,
+    "transaction_hour": 23,
+    "merchant_category": "Electronics",
+    "card_type": "Amex",
+    "transaction_channel": "ATM",
+    "location": "Bengaluru",
+    "distance_from_home_km": 90,
+    "prev_transactions_24hr": 7,
+    "card_age_months": 6,
+    "customer_age": 31,
+    "credit_score": 520,
+    "account_status": "Active"
+  }
+]

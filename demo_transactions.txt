@@ -1,0 +1,6 @@
+amount,transaction_hour,merchant_category,card_type,transaction_channel,location,distance_from_home_km,prev_transactions_24hr,card_age_months,customer_age,credit_score,account_status
+3200,12,Food,Visa,POS,Mumbai,4,1,30,35,700,Active
+21000,1,Travel,MasterCard,Online,Foreign,650,16,3,27,390,Inactive
+5500,18,Shopping,RuPay,ATM,Delhi,22,5,10,41,640,Active
+18000,2,Electronics,Amex,Online,Foreign,450,11,2,25,410,Inactive
+900,15,Food,Visa,POS,Pune,2,1,48,46,790,Active

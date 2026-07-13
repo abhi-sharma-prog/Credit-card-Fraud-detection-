@@ -1,0 +1,117 @@
+{
+  "Logistic_Regression": {
+    "best_params": {
+      "C": 10,
+      "solver": "liblinear"
+    },
+    "accuracy": 0.9651,
+    "precision": 0.6264,
+    "recall": 0.95,
+    "f1_score": 0.755,
+    "roc_auc": 0.9939,
+    "confusion_matrix": [
+      [
+        966,
+        34
+      ],
+      [
+        3,
+        57
+      ]
+    ],
+    "scaled": true
+  },
+  "Random_Forest": {
+    "best_params": {
+      "max_depth": 10,
+      "min_samples_split": 2,
+      "n_estimators": 200
+    },
+    "accuracy": 0.9887,
+    "precision": 0.9444,
+    "recall": 0.85,
+    "f1_score": 0.8947,
+    "roc_auc": 0.9978,
+    "confusion_matrix": [
+      [
+        997,
+        3
+      ],
+      [
+        9,
+        51
+      ]
+    ],
+    "scaled": false
+  },
+  "Gradient_Boosting": {
+    "best_params": {
+      "learning_rate": 0.05,
+      "max_depth": 3,
+      "n_estimators": 200
+    },
+    "accuracy": 0.9915,
+    "precision": 0.9636,
+    "recall": 0.8833,
+    "f1_score": 0.9217,
+    "roc_auc": 0.9983,
+    "confusion_matrix": [
+      [
+        998,
+        2
+      ],
+      [
+        7,
+        53
+      ]
+    ],
+    "scaled": false
+  },
+  "XGBoost": {
+    "best_params": {
+      "learning_rate": 0.1,
+      "max_depth": 3,
+      "n_estimators": 200,
+      "subsample": 1.0
+    },
+    "accuracy": 0.9896,
+    "precision": 0.9298,
+    "recall": 0.8833,
+    "f1_score": 0.906,
+    "roc_auc": 0.9991,
+    "confusion_matrix": [
+      [
+        996,
+        4
+      ],
+      [
+        7,
+        53
+      ]
+    ],
+    "scaled": false
+  },
+  "KNN": {
+    "best_params": {
+      "metric": "manhattan",
+      "n_neighbors": 7,
+      "weights": "distance"
+    },
+    "accuracy": 0.9811,
+    "precision": 1.0,
+    "recall": 0.6667,
+    "f1_score": 0.8,
+    "roc_auc": 0.9292,
+    "confusion_matrix": [
+      [
+        1000,
+        0
+      ],
+      [
+        20,
+        40
+      ]
+    ],
+    "scaled": true
+  }
+}

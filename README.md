@@ -1,41 +1,81 @@
-# 💳 Credit Card Fraud Detection using Machine Learning
+# 💳 Credit Card Fraud Detection Using Machine Learning
 
-A machine learning-based Credit Card Fraud Detection System that identifies fraudulent transactions using multiple classification algorithms. The project includes a modern Streamlit web application for real-time fraud prediction and an interactive dashboard for transaction analysis.
+![Python](https://img.shields.io/badge/Python-3.11-blue?logo=python)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-ML-orange?logo=scikitlearn)
+![XGBoost](https://img.shields.io/badge/XGBoost-Latest-green)
+![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-red?logo=streamlit)
+![License](https://img.shields.io/badge/License-MIT-yellow)
 
----
-
-## 📌 Project Overview
-
-Credit card fraud is a major challenge for financial institutions due to the increasing number of online transactions. This project applies supervised machine learning techniques to classify transactions as **Legitimate** or **Fraudulent** based on customer, transaction, and account-related features.
-
-The project compares multiple machine learning algorithms and deploys the trained models through an interactive Streamlit application.
+A complete **Machine Learning-based Credit Card Fraud Detection System** that detects fraudulent credit card transactions using multiple supervised learning algorithms. The project includes an interactive **Streamlit web application** for real-time prediction, model comparison, and fraud analytics.
 
 ---
 
-## 🚀 Features
+# 📖 Table of Contents
 
-- Data preprocessing and feature engineering
-- Label encoding for categorical features
-- Feature scaling using StandardScaler
-- Comparison of five machine learning models
-- Performance evaluation using multiple metrics
-- Real-time fraud prediction
-- Interactive Streamlit dashboard
-- CSV upload for batch prediction
-- Attractive visualizations using Plotly
+- Overview
+- Features
+- Dataset
+- Machine Learning Models
+- Technologies Used
+- Project Structure
+- Installation
+- Running the Project
+- Workflow
+- Model Evaluation
+- Future Improvements
+- Author
 
 ---
 
-## 📂 Dataset
+# 📌 Overview
 
-The project uses a realistic credit card transaction dataset containing:
+Credit card fraud has become one of the biggest challenges in the digital payment ecosystem. Financial institutions process millions of transactions every day, making manual fraud detection impossible.
 
-- **5,300 Transactions**
-- **12 Input Features**
-- **300 Fraudulent Transactions**
-- **5,000 Legitimate Transactions**
+This project applies **Machine Learning** techniques to automatically classify transactions as **Legitimate** or **Fraudulent** based on transaction behaviour, customer information, and account-related features.
 
-### Features
+The project also provides an interactive **Streamlit dashboard** that allows users to enter transaction details and receive real-time fraud predictions.
+
+---
+
+# ✨ Features
+
+✔ Data preprocessing
+
+✔ Label Encoding
+
+✔ Feature Scaling
+
+✔ Five Machine Learning Models
+
+✔ Model Performance Comparison
+
+✔ Confusion Matrix
+
+✔ ROC Curve Analysis
+
+✔ Real-Time Fraud Prediction
+
+✔ Streamlit Dashboard
+
+✔ CSV Upload Support
+
+✔ Interactive Data Visualizations
+
+---
+
+# 📊 Dataset
+
+The project uses a realistic credit card transaction dataset.
+
+| Property | Value |
+|----------|------:|
+| Total Records | 5,300 |
+| Legitimate Transactions | 5,000 |
+| Fraudulent Transactions | 300 |
+| Input Features | 12 |
+| Target Variable | is_fraud |
+
+### Input Features
 
 - Amount
 - Transaction Hour
@@ -50,31 +90,35 @@ The project uses a realistic credit card transaction dataset containing:
 - Credit Score
 - Account Status
 
-**Target Variable**
+### Target
 
-- `is_fraud`
-  - 0 → Legitimate
-  - 1 → Fraud
+```
+0 → Legitimate
 
----
-
-## 🤖 Machine Learning Models
-
-The following models are implemented and compared:
-
-- Logistic Regression
-- Random Forest
-- Gradient Boosting
-- XGBoost
-- K-Nearest Neighbors (KNN)
-
-The best-performing model is saved and used for real-time predictions.
+1 → Fraudulent
+```
 
 ---
 
-## 📊 Evaluation Metrics
+# 🤖 Machine Learning Models
 
-The models are evaluated using:
+The following supervised learning algorithms are implemented and evaluated.
+
+| Model | Purpose |
+|--------|----------|
+| Logistic Regression | Baseline Linear Model |
+| Random Forest | Ensemble Learning |
+| Gradient Boosting | Boosting Algorithm |
+| XGBoost | Optimized Gradient Boosting |
+| K-Nearest Neighbors | Distance-Based Classification |
+
+The best-performing model is automatically saved and used for prediction in the Streamlit application.
+
+---
+
+# 📈 Evaluation Metrics
+
+Each model is evaluated using:
 
 - Accuracy
 - Precision
@@ -83,39 +127,41 @@ The models are evaluated using:
 - ROC-AUC Score
 - Confusion Matrix
 
+These metrics help compare the performance of different classifiers on imbalanced fraud data.
+
 ---
 
-## 🛠️ Technologies Used
+# 🛠 Technologies Used
 
-### Programming Language
+## Programming Language
 
 - Python
 
-### Libraries
+## Libraries
 
 - Pandas
 - NumPy
-- Scikit-learn
+- Scikit-Learn
 - XGBoost
+- Streamlit
 - Plotly
 - Matplotlib
 - Seaborn
-- Streamlit
 - Joblib
 
 ---
 
-## 📁 Project Structure
+# 📁 Project Structure
 
 ```
 Credit-Card-Fraud-Detection/
 │
 ├── app.py
 ├── train_models.py
+├── jupyter.ipynb
 ├── credit_card_fraud_realistic.csv
 ├── requirements.txt
 ├── README.md
-├── jupyter.ipynb
 │
 ├── models/
 │   ├── Logistic_Regression.pkl
@@ -128,26 +174,28 @@ Credit-Card-Fraud-Detection/
 │   ├── feature_names.pkl
 │   └── results.json
 │
-└── logs/
+├── logs/
+│
+└── images/
 ```
 
 ---
 
-## ⚙️ Installation
+# ⚙ Installation
 
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/Credit-Card-Fraud-Detection.git
+git clone https://github.com/abhi-sharma-prog/Credit-card-Fraud-detection-.git
 ```
 
-Move into the project directory
+Move into the project folder
 
 ```bash
 cd Credit-Card-Fraud-Detection
 ```
 
-Install the required packages
+Install dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -155,92 +203,144 @@ pip install -r requirements.txt
 
 ---
 
-## ▶️ Running the Project
+# ▶ Running the Project
 
-### Train the Models
+## Train Models
 
 ```bash
 python train_models.py
 ```
 
-### Launch the Streamlit Application
+## Launch Streamlit
 
 ```bash
 streamlit run app.py
 ```
 
-Then open the local URL shown in the terminal.
+Open the local URL shown in the terminal.
 
 ---
 
-## 🔄 Workflow
+# 🔄 Project Workflow
 
 ```
 Dataset
-      │
-      ▼
-Data Preprocessing
-      │
-      ▼
+    │
+    ▼
+Data Cleaning
+    │
+    ▼
 Feature Engineering
-      │
-      ▼
+    │
+    ▼
+Label Encoding
+    │
+    ▼
+Feature Scaling
+    │
+    ▼
 Train/Test Split
-      │
-      ▼
-Model Training
-      │
-      ▼
-Model Evaluation
-      │
-      ▼
-Save Best Models
-      │
-      ▼
-Streamlit Web Application
-      │
-      ▼
+    │
+    ▼
+Train ML Models
+    │
+    ▼
+Performance Evaluation
+    │
+    ▼
+Save Trained Models
+    │
+    ▼
+Streamlit Dashboard
+    │
+    ▼
 Fraud Prediction
 ```
 
---- 
-## 📸 Application Screenshots
+---
 
+# 📸 Application Screenshots
 
 ### Dashboard
 
-![Dashboard](images/dashboard.png)
+> Add image here
+
+```
+images/Dashboard.png
+```
+
+---
 
 ### Model Selection
 
-![Model Selection](images/model_selection.png)
+> Add image here
+
+```
+images/model_selection.png
+```
+
+---
 
 ### Prediction Page
 
-![Prediction](images/prediction.png)
+> Add image here
+
+```
+images/prediction.png
+```
 
 ---
 
-## 📈 Future Improvements
+# 📌 Results
 
-- Deep Learning Models (LSTM / ANN)
-- Real-time API Integration
+The project compares five machine learning algorithms and selects the best-performing model for deployment.
+
+Typical evaluation metrics include:
+
+- High Accuracy
+- High Precision
+- High Recall
+- Excellent F1 Score
+- Strong ROC-AUC Performance
+
+The trained model is deployed through an interactive Streamlit web application for real-time fraud detection.
+
+---
+
+# 🚀 Future Improvements
+
+- Deep Learning Models (ANN, LSTM)
+- Real-Time Banking API Integration
+- Explainable AI (SHAP/LIME)
 - Cloud Deployment
-- Explainable AI (SHAP)
-- Live Banking Transaction Support
+- Docker Support
+- CI/CD Pipeline
+- REST API using FastAPI
 
 ---
 
-## 👨‍💻 Author
+# 🤝 Contributing
+
+Contributions are welcome.
+
+If you find a bug or have an idea for improvement, feel free to fork the repository and submit a pull request.
+
+---
+
+# 📜 License
+
+This project is intended for educational and research purposes.
+
+---
+
+# 👨‍💻 Author
 
 **Abhishek**
 
 Master of Computer Applications (MCA)
 
-Machine Learning | Data Analytics | Data Science | Python | Streamlit
+Machine Learning • Data Analytics • Python • Streamlit • Data Science
 
 ---
 
-## ⭐ Support
-
-If you found this project useful, consider giving it a ⭐ on GitHub.
+## ⭐ If you found this project useful, consider giving it a Star on GitHub!

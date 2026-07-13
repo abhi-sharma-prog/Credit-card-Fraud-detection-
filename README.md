@@ -266,7 +266,7 @@ Fraud Prediction
 > Add image here
 
 ```
-images/Dashboard.png
+images\Dashboard.png
 ```
 
 ---
